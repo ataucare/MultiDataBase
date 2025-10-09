@@ -10,6 +10,7 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="Mapster" Version="7.4.0" />
     <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.20" />
     <PackageReference Include="Microsoft.AspNetCore.SpaProxy">
       <Version>8.*-*</Version>
@@ -25,7 +26,12 @@
     <ProjectReference Include="..\alvaro.multidatabase.client\alvaro.multidatabase.client.esproj">
       <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
     </ProjectReference>
-    <ProjectReference Include="..\Alvaro.MultiDatabase.Model\Alvaro.MultiDatabase.Model.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Alvaro.MultiDatabase.Core\Alvaro.MultiDatabase.Core.csproj" />
+    <ProjectReference Include="..\Alvaro.MultiDatabase.SqlServer\Alvaro.MultiDatabase.SqlServer.csproj" />
+    <ProjectReference Include="..\Alvaro.MultiDatabase.MySql\Alvaro.MultiDatabase.MySql.csproj" />
   </ItemGroup>
 
 </Project>

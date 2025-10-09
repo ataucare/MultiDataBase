@@ -7,7 +7,11 @@ Project("{54A90642-561A-4BB1-A94E-469ADEE60C69}") = "alvaro.multidatabase.client
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Alvaro.MultiDatabase.Server", "Alvaro.MultiDatabase.Server\Alvaro.MultiDatabase.Server.csproj", "{022D78B2-F938-4B3C-9E0A-C49DA5C9BEC7}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Alvaro.MultiDatabase.Model", "Alvaro.MultiDatabase.Model\Alvaro.MultiDatabase.Model.csproj", "{378F0833-3584-4C27-83B7-FF4B377B470B}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Alvaro.MultiDatabase.Core", "Alvaro.MultiDatabase.Core\Alvaro.MultiDatabase.Core.csproj", "{0A068FE2-E417-4AAC-8694-D101F395CD84}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Alvaro.MultiDatabase.SqlServer", "Alvaro.MultiDatabase.SqlServer\Alvaro.MultiDatabase.SqlServer.csproj", "{537F9FB9-3146-4E48-92FA-E521BDF1735B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Alvaro.MultiDatabase.MySql", "Alvaro.MultiDatabase.MySql\Alvaro.MultiDatabase.MySql.csproj", "{524D6849-5FA7-4F8B-B10F-ECEDBC1218C6}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -25,10 +29,18 @@ Global
 		{022D78B2-F938-4B3C-9E0A-C49DA5C9BEC7}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{022D78B2-F938-4B3C-9E0A-C49DA5C9BEC7}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{022D78B2-F938-4B3C-9E0A-C49DA5C9BEC7}.Release|Any CPU.Build.0 = Release|Any CPU
-		{378F0833-3584-4C27-83B7-FF4B377B470B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{378F0833-3584-4C27-83B7-FF4B377B470B}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{378F0833-3584-4C27-83B7-FF4B377B470B}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{378F0833-3584-4C27-83B7-FF4B377B470B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0A068FE2-E417-4AAC-8694-D101F395CD84}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0A068FE2-E417-4AAC-8694-D101F395CD84}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0A068FE2-E417-4AAC-8694-D101F395CD84}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0A068FE2-E417-4AAC-8694-D101F395CD84}.Release|Any CPU.Build.0 = Release|Any CPU
+		{537F9FB9-3146-4E48-92FA-E521BDF1735B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{537F9FB9-3146-4E48-92FA-E521BDF1735B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{537F9FB9-3146-4E48-92FA-E521BDF1735B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{537F9FB9-3146-4E48-92FA-E521BDF1735B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{524D6849-5FA7-4F8B-B10F-ECEDBC1218C6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{524D6849-5FA7-4F8B-B10F-ECEDBC1218C6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{524D6849-5FA7-4F8B-B10F-ECEDBC1218C6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{524D6849-5FA7-4F8B-B10F-ECEDBC1218C6}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
